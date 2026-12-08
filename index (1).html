@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Soban Garments Shop - clothing at Sahulat Bazar, Bhalwal.">
+<title>Soban Garments Shop</title>
+<style>
+:root{--ink:#20242b;--muted:#687080;--accent:#b84b65;--cream:#fff8f5;--line:#f0e3e2}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+header{background:var(--cream);padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:22px;letter-spacing:.3px}.logo span{color:var(--accent)}
+nav a{color:var(--ink);text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:76px 7%;background:linear-gradient(120deg,#fff8f5,#f9e7eb);text-align:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:14px auto;max-width:760px}
+.hero p{color:var(--muted);font-size:17px;line-height:1.6;max-width:600px;margin:0 auto 26px}
+.btn{display:inline-block;background:var(--accent);color:white;text-decoration:none;padding:14px 22px;border-radius:9px;font-weight:700}
+section{padding:54px 7%}.section-title{text-align:center;margin:0 0 10px;font-size:30px}.sub{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:580px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:auto}
+.tile{background:#fff9f7;border:1px solid var(--line);border-radius:16px;padding:28px 20px;text-align:center}
+.tile .symbol{font-size:38px}.tile h3{margin:12px 0 8px}.tile p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+.about{background:#fafafa;text-align:center}.about p{max-width:700px;margin:14px auto;color:var(--muted);line-height:1.7}
+.contact{max-width:720px;margin:auto;text-align:center}.contact-box{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--cream);line-height:1.9}
+.contact a{color:var(--accent);font-weight:700;text-decoration:none}
+footer{background:#20242b;color:#fff;text-align:center;padding:22px;font-size:13px}
+@media(max-width:650px){header{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}.grid{grid-template-columns:1fr}.hero{padding:58px 6%}section{padding:44px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SOBAN <span>GARMENTS</span></div>
+  <nav><a href="#home">Home</a><a href="#collections">Collections</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="eyebrow">Welcome to</div>
+  <h1>Soban Garments Shop</h1>
+  <p>Discover clothing styles for your everyday wardrobe. Visit our shop at Sahulat Bazar, Bhalwal.</p>
+  <a class="btn" href="https://wa.me/923711704845">Contact us on WhatsApp</a>
+</section>
+<section id="collections">
+  <h2 class="section-title">Our Collections</h2>
+  <p class="sub">Explore our clothing categories. Ask us about the latest designs and availability.</p>
+  <div class="grid">
+    <article class="tile"><div class="symbol">👕</div><h3>Everyday Wear</h3><p>Comfortable styles for daily use.</p></article>
+    <article class="tile"><div class="symbol">🧥</div><h3>Seasonal Styles</h3><p>Clothing options for changing seasons.</p></article>
+    <article class="tile"><div class="symbol">👗</div><h3>Fashion &amp; More</h3><p>Visit us to explore available designs.</p></article>
+  </div>
+</section>
+<section class="about">
+  <h2 class="section-title">Visit Our Shop</h2>
+  <p>We welcome you to Soban Garments Shop at Sahulat Bazar, Bhalwal. For product details, availability, or shop information, contact us directly.</p>
+</section>
+<section id="contact">
+  <div class="contact">
+    <h2 class="section-title">Contact &amp; Location</h2>
+    <p class="sub">We'd be happy to hear from you.</p>
+    <div class="contact-box">
+      <strong>Soban Garments Shop</strong><br>
+      Phone / WhatsApp: <a href="tel:+923711704845">+92 371 1704845</a><br>
+      Location: Bhalwal Sahulat Bazar<br><br>
+      <a class="btn" href="https://wa.me/923711704845">Message on WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© <span id="year"></span> Soban Garments Shop. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
